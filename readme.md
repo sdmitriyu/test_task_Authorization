@@ -183,4 +183,4 @@ README.md
 
 Дмитрий Соловьёв
 - Telegram: @Dmitriy_hrist_muz
-- GitHub: https://github.com/sdmitriyu
+- GitHub: https://github.com/sdmitriyu/test_task_Authorization
